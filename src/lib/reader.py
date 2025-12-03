@@ -5,9 +5,9 @@ def reader(input):
     :param input: the file to input (from the directory of the day)
     """
 
-    prefix = f"src/inputs/"
+    prefix = "src/inputs/"
 
-    file = open(prefix + input)
+    file = open(prefix + input + ".txt")
 
     with file:
         for line in file:
